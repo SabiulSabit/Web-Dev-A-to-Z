@@ -43,6 +43,8 @@
 
 Here a beginner web developer will find some of the best resource for his journey through a full stack developer.I have divided the full repository in two major parts. One is for frontend and one is backend. On those section I added some resourse and course link so that you can follow that. I also added some paid course google drive link. I hope if one is follow those course one by one he/she will definetly abel to work as a full stack developer.
 
+For problem-solving explanations, MERN guides and Bangla programming tutorials, also see my site [Code to HaveN](https://codetohaven.com/).
+
 * Best of Luck :smile:
 
 
@@ -159,12 +161,14 @@ Node.js is an open-source, cross-platform, JavaScript runtime environment that e
 * [Node.js Official Documentation](https://nodejs.org/en/docs/) - If you want to work with Node.js,you have to read this documentation today or tomorrow.
 * [Node.js -MDN](https://developer.mozilla.org/en-US/docs/Glossary/Node.js) - This is the best documentation of node js i found so far. Everything is described clearly.
 * [Node+Express](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction) - This documentation is about the express.js and node.js integration.
+* [Full-stack MERN developer career guideline (Bangla)](https://codetohaven.com/articles/%E0%A6%AB%E0%A7%81%E0%A6%B2%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8-mern-%E0%A6%A1%E0%A7%87%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8) - A step-by-step roadmap for becoming a MERN developer, on Code to HaveN.
 * https://www.nodecertification.com - Node.js Certification Study Guide
 
 
 #### Video Material
 
 * [Node JS tutorial series for beginners](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gcy9lrvMJ75z9maRw4byYp) - This is a great tutorial for beginners created by The Net Ninja.
+* [Code to HaveN on YouTube](https://www.youtube.com/@codetohaven) - 200+ MERN stack lessons in Bangla, from Node.js and Express.js basics to full projects.
 * [Udemy - NodeJS - The Complete Guide (incl. MVC, REST APIs, GraphQL)](https://drive.google.com/drive/folders/1sJ-wVqJuuDmxCdVUy598kOY01zQiJejU?usp=sharing) - This is a paid course on udemy. So I put a google drive link so that you can download it from there. Here you will build a ecommerce site.
 * [Code with Node: Learn by Doing](https://www.udemy.com/course/code-with-node/) - This is also a good tutorial about Node.js. Here you will build a professional website with Node.js.
 * [Udemy - The Complete Node.js Developer Course (3rd Edition)](https://drive.google.com/drive/folders/1nl3feY7WOM4sJvN0d8fP4JD1igoNYdc7?usp=sharing) - This is also a paid course in udemy, so i also put a google drive link here. Here you can leran node js by buliding 3 project in Node.js.
